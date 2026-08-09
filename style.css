@@ -1,0 +1,64 @@
+:root {
+  --text: #1A1D21;
+  --background: #FAFAF9;
+  --main: #2C3E50;
+  --accent: #4A6FA5;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'IBM Plex Sans', sans-serif;
+  background-color: var(--background);
+  color: var(--text);
+  line-height: 1.6;
+  padding: 2rem;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+header {
+  padding-bottom: 2rem;
+}
+
+.wordmark {
+  font-weight: 600;
+  font-size: 1.25rem;
+  color: var(--main);
+}
+
+.hero {
+  padding: 3rem 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.proof-statement {
+  font-size: 1.4rem;
+  font-weight: 400;
+  color: var(--main);
+  max-width: 650px;
+}
+
+.work {
+  padding: 2rem 0;
+}
+
+.work h2 {
+  font-weight: 600;
+  color: var(--main);
+  margin-bottom: 0.5rem;
+}
+
+a {
+  color: var(--accent);
+}
+
+footer {
+  padding-top: 3rem;
+  font-size: 0.85rem;
+  color: #888;
+}
